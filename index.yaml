@@ -10,6 +10,14 @@ entries:
     - https://github.com/spiceai/helm-charts/releases/download/spiceai-2.5.0-rc.1/spiceai-2.5.0-rc.1.tgz
     version: 2.5.0-rc.1
   - apiVersion: v2
+    created: "2026-12-18T01:32:51.553197545Z"
+    description: Spice.ai OSS
+    digest: ccca8e7661043322f3cf00d8d49795b4806fcc570e31feda1c21a68b205cf8bf
+    name: spiceai
+    urls:
+    - https://github.com/spiceai/helm-charts/releases/download/spiceai-2.4.5/spiceai-2.4.5.tgz
+    version: 2.4.5
+  - apiVersion: v2
     created: "2026-12-15T09:36:57.085047444Z"
     description: Spice.ai OSS
     digest: cd0fd68d224d3519d97ebd5a89a4a0198d2971ce4e9f3d9363d9b7f6dddf48f6
@@ -897,4 +905,4 @@ entries:
     urls:
     - https://github.com/spiceai/helm-charts/releases/download/spiceai-0.1.0/spiceai-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T01:13:10.753961145Z"
+generated: "2026-12-18T01:32:51.553567615Z"
